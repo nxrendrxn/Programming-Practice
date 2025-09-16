@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="with=device-width,intial-scale=1.0">
+        <title>ADIDAS</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="icon" href="Images/Logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <marquee><pre>NEW ADIDAS PREDATOR IS UP FOR SALE GO GET IT NOW        NEW ADIDAS PREDATOR IS UP FOR SALE GO GET IT NOW        NEW ADIDAS PREDATOR IS UP FOR SALE GO GET IT NOW        NEW ADIDAS PREDATOR IS UP FOR SALE GO GET IT NOW        NEW ADIDAS PREDATOR IS UP FOR SALE GO GET IT NOW</pre></marquee>
+        <section class="header">
+            <nav>
+                <a href="adidas.html"><img src="Images/Logo.png"></a>
+                <div class="nav-links">
+                    <ul>
+                        <li><a href="">HOME</a></li>
+                        <li><a href="">MEN</a></li>
+                        <li><a href="">WOMEN</a></li>
+                        <li><a href="">KIDS</a></li>
+                        <li><a href="">SPORTS</a></li>
+                        <li><a href="">OUTLET</a></li>
+                        <li><a href="">LIFESTYLE</a></li>
+                    </ul>
+                </div>
+                <div class="text-box">
+                    <h1>ALL IN OR NOTHING</h1>
+                    <p>The slogan "All In or Nothing" encapsulates the idea of total commitment and dedication to one's goals, whether in sports or in life.<br>It emphasizes the importance of giving your all, leaving nothing behind, and fully embracing challenges and opportunities.</p>
+                    <a href="" class="hero-btn">CLICK TO KNOW MORE</a>
+                </div>
+            </nav>
+        </section>
+        <section class="Argentina">
+            <div class="container">
+                <video autoplay loop muted plays-inline class="background-clip">
+                    <source src="Images/EVERY ARGENTINA GOAL FROM THE 2022 FIFA WORLD CUP.mp4" type="video/mp4">
+                </video>
+                            </div>
+            <nav>
+                <div class="text-box2">
+                    <h1>THIS IS ARGENTINA</h1>
+                    <p>Check out the official merchandise of the WORLD CHAMPIONS</p>
+                    <a href="" class="hero-btn">CLICK TO KNOW MORE</a>
+                </div>
+            </nav>
+        </section>
+        <section class="Realmadrid">
+            <nav>
+                <div class="text-box3">
+                    <h1>REAL MADRID</h1>
+                    <p>Check out the official merchandise of the CHAMPIONS OF CHAMPIONS LEAGUE</p>
+                    <!--AUDIO IS EMBEDDED IN ANCHOR TAG WHICH ACTS AS A BUTTON FOR THE AUDIO FILE IN SITE-->
+                    <a href="Images/BENZEMAAAAAA.mp3" class="hero-btn">CLICK TO LISTEN TO THE REAL MADRID COMMENTARY</a>
+                </div>
+            </nav>
+        </section>
+        <section class="moving">
+            <marquee behavior="scroll" direction="left" scrollamount="20">
+                <img src="https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/20fa90326f3c4bdebab0aee700974298_9366/Argentina_Pre-Match_Jersey_Blue_HG7233_21_model.jpg">
+                <img src="https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/8b01596a2d4a4aa3baa3d7360c2fe479_9366/Manchester_United_23-24_Third_Jersey_White_IP1741_HM4.jpg">
+                <img src="https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/4a242826485445f3a1ff3bd9b6952e39_9366/Inter_Miami_CF_24-25_Messi_Home_Authentic_Jersey_Pink_JE9742_25_model.jpg">
+            </marquee>
+        </section>
+        <section class="prod">
+            <h4>OUR PRODUCTS</h4>
+            <div class="row">
+                <div class="prod-col">
+                    <img src="Images/prod/FC_Bayern_23-24_Away_Jersey_Blac.jpg">
+                    <div class="layer">
+                        <h9>₹6999</h9>
+                    </div>
+                </div>
+                <div class="prod-col">
+                    <img src="Images/prod/Inter_Miami_CF_24-25_Messi_Home.jpg">
+                    <div class="layer">
+                        <h9>₹7899</h9>
+                    </div>
+                </div>
+                <div class="prod-col">
+                    <img src="Images/prod/Manchester_United_23-24_Third_Je.jpg">
+                    <div class="layer">
+                        <h9>₹4599</h9>
+                    </div>
+                </div>
+                <div class="prod-col">
+                    <img src="Images/prod/Argentina_Pre-Match_Jersey_Blue.jpg">
+                    <div class="layer">
+                        <h9>₹2999</h9>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="forms">
+            <section class="forms">
+                <h4>SIGN UP</h4>
+                <form action="submit_form.php" onsubmit="return validateForm()">
+                    <label for="namee">Name:</label><br>
+                    <input type="text" id="namee" name="namee"><br>
+                    <label for="age">Age:</label><br>
+                    <input type="number" id="age" name="age"><br>
+                    <label for="email">Email ID:</label><br>
+                    <input type="email" id="email" name="email"><br>
+                    <input type="radio" id="tcs" name="tcs" value="accepted">
+                    <label for="tcs">CLICK TO ACCEPT THE TERMS AND CONDITIONS</label><br>
+                    <input type="submit" value="Submit">
+                </form>
+            </section>
+            <script>
+                function validateForm() {
+                    var name = document.getElementById("namee").value;
+                    var age = document.getElementById("age").value;
+                    var email = document.getElementById("email").value;
+                    var checkbox = document.getElementById("tcs").checked;
+        
+                    if (name == "" || age == "" || email == "" || !checkbox) {
+                        alert("Please fill out all the fields and accept the terms and conditions");
+                        return false;
+                    }
+        
+                    // Additional validation logic can be added here if needed
+        
+                    return true;
+                }
+            </script>
+    </body>
+</html>

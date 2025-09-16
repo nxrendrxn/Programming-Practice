@@ -1,0 +1,1 @@
+gp=gross(struct salary arr[i]);
